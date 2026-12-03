@@ -2,7 +2,8 @@ import type { GetStaticProps, NextPage } from "next";
 import Image from "next/image";
 import { HiOutlineLocationMarker } from "react-icons/hi";
 import { SiGithub, SiGmail, SiX } from "react-icons/si";
-import { FaLinkedin } from "react-icons/fa";import { type Types, useLanyardWS } from "use-lanyard";
+import { FaLinkedin } from "react-icons/fa";
+import { type Types, useLanyard } from "use-lanyard";
 import { Email, GitHub, LinkedIn, Twitter } from "../container/socials";
 import { lanyardData, profile } from "../util";
 
@@ -11,7 +12,7 @@ interface Props {
 }
 
 const Index: NextPage<Props> = (props) => {
-	const lanyard = useLanyardWS(profile.discordId, {
+	const lanyard = useLanyard(profile.discordId, {
 		initialData: props.lanyard ?? undefined,
 	});
 

@@ -61,7 +61,7 @@ export default async function handler(
     return res.redirect(303, "/thanks");
   } catch (error) {
     if (error instanceof z.ZodError) {
-      return res.status(400).json({ error: error.errors });
+      return res.status(400).json({ error: error.issues });
     }
 
     console.error(error);
