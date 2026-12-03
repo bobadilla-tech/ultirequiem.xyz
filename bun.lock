@@ -6,7 +6,7 @@
       "name": "website",
       "dependencies": {
         "@headlessui/react": "^2.2.10",
-        "alistair": "^1.4.0",
+        "alistair": "^1.17.0",
         "dayjs": "^1.11.23",
         "framer-motion": "^14.14.0",
         "hamburger-react": "^2.5.1",
@@ -404,7 +404,7 @@
 
     "agent-base": ["agent-base@7.1.4", "", {}, "sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ=="],
 
-    "alistair": ["alistair@1.16.0", "", { "dependencies": { "@types/node": "^22.10.10", "colorette": "^2.0.20" }, "peerDependencies": { "react": "*" } }, "sha512-I0759N2Vsgu3ZAvHUun5lgHCLgP3YFyXgrjo+jC49kFZDwRKkHvU3ZXZaGVwqPlMWTGDl781yZ5JFl+yD5u1OA=="],
+    "alistair": ["alistair@1.17.0", "", { "dependencies": { "@types/node": "^22.10.10", "colorette": "^2.0.20" }, "peerDependencies": { "react": "*" } }, "sha512-YkQcCZVXA3NghZZ/vBaFpTW00K5DbQYBp2MIYfUJ8hi5mEsJCyDG8pw3Y0fpufsCtJB6+IMKpZoVlbL0UB0IXg=="],
 
     "anser": ["anser@1.4.10", "", {}, "sha512-hCv9AqTQ8ycjpSd3upOJd7vFwW1JaoYQ7tpham03GJ1ca8/65rqn0RpaWpItOAd6ylW9wAw6luXYPJIyPFVOww=="],
 

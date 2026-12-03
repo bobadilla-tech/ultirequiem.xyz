@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@headlessui/react": "^2.2.10",
-    "alistair": "^1.4.0",
+    "alistair": "^1.17.0",
     "dayjs": "^1.11.23",
     "framer-motion": "^14.14.0",
     "hamburger-react": "^2.5.1",
